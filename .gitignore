@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+backup_original/
+docs/data_layers.pdf
+docs/Project_Notes_Sketches.pdf
